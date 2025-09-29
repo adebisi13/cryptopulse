@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App base styles */
+:root {
+	scroll-behavior: smooth;
+}
+
+body {
+	@apply bg-gray-950 text-gray-100 antialiased;
+}
+
+/* Reusable container */
+.container-responsive {
+	@apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+}
